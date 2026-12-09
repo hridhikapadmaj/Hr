@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f1ec">
+  <title>Niya — Chapter 20</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="password-screen" id="passwordScreen" aria-label="Password protection">
+    <form class="password-card" id="passwordForm">
+      <p class="eyebrow">A PRIVATE LITTLE SURPRISE</p>
+      <div class="password-star">✳</div>
+      <h1>For Niya,<br><em>and Niya only.</em></h1>
+      <p>Enter the password to open your birthday surprise.</p>
+      <label class="password-label" for="sitePassword">PASSWORD</label>
+      <input id="sitePassword" type="password" autocomplete="off" placeholder="Enter password" required>
+      <button class="pill-button" type="submit">Open the surprise ↗</button>
+      <p class="password-error" id="passwordError" role="alert" aria-live="polite"></p>
+    </form>
+  </section>
+  <div id="protectedSite" hidden>
+
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home">N / 20</a>
+    <span class="top-note">A little something for you</span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-kicker"><span></span> DECEMBER  ·  A DAY FOR NIYA <span></span></div>
+      <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+      <h1>Happy birthday,<br><em>Niya.</em></h1>
+      <p class="hero-sub">Twenty looks like the start of something lovely.</p>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="cake">✳</div>
+        <span class="spark s1">✦</span><span class="spark s2">✧</span>
+        <span class="spark s3">·</span><span class="spark s4">✦</span>
+      </div>
+      <button class="pill-button" id="openNote">A little surprise <span>↗</span></button>
+      <p class="scroll-hint">SCROLL A LITTLE ↓</p>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">FOR YOUR TWENTIETH</p>
+      <h2>Not a big speech.<br><em>Just a little reminder.</em></h2>
+      <p class="body-copy">I hope this year brings you new things to look forward to, people who make you feel at home, and plenty of reasons to laugh. You deserve a really good year.</p>
+    </section>
+
+    <section class="memories section-wrap" id="memories">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE PHOTO ALBUM</p><h2>Little moments,<br><em>kept close.</em></h2></div>
+        <span class="count">01 — 06</span>
+      </div>
+      <div class="gallery">
+        <figure class="photo-card tall">
+          <img src="assets/01-orientation.jpg" alt="A memory from the first orientation days" loading="lazy">
+          <figcaption><span>01</span> Orientation days</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/02-first-year.jpg" alt="A first-year memory together" loading="lazy">
+          <figcaption><span>02</span> First-year diaries</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/03-first-college-event.jpg" alt="The first college programme together" loading="lazy">
+          <figcaption><span>03</span> Our first college event</figcaption>
+        </figure>
+        <figure class="photo-card tall">
+          <img src="assets/04-eyeliner-moment.jpg" alt="A casual eyeliner moment" loading="lazy">
+          <figcaption><span>04</span> A random day</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/05-good-memory.jpg" alt="A favourite memory together" loading="lazy">
+          <figcaption><span>05</span> One good memory</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="assets/06-after-class.jpg" alt="A quick snap after class" loading="lazy">
+          <figcaption><span>06</span> After class</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-inner">
+        <p class="eyebrow">A MOMENT IN MOTION</p>
+        <h2>And a little<br><em>video memory.</em></h2>
+        <video controls playsinline preload="metadata" poster="assets/06-after-class.jpg">
+          <source src="assets/little-moments.mp4" type="video/mp4">
+          Your browser does not support this video.
+        </video>
+        <p class="video-caption">Some moments are better kept as they are.</p>
+      </div>
+    </section>
+
+    <section class="letter section-wrap" id="note">
+      <div class="letter-card">
+        <p class="eyebrow">A NOTE FOR YOU</p>
+        <div class="letter-mark">“</div>
+        <h2>Dear Niya,</h2>
+        <p class="letter-copy">Happy 20th birthday! I'm really glad our paths crossed. Thank you for the conversations, the laughs, the little everyday moments and all the memories we've made along the way.</p>
+        <p class="letter-copy">I hope this new chapter is kind to you and brings you happiness, confidence, good surprises and everything you've been wishing for. Keep being yourself. Have the loveliest birthday.</p>
+        <p class="signoff">With love, <span>your friend ♡</span></p>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">CHAPTER 20</p>
+      <h2>Here's to you,<br><em>Niya.</em></h2>
+      <p>Have the best birthday.</p>
+      <div class="closing-star">✳</div>
+      <a href="#home" class="back-top">BACK TO THE TOP ↑</a>
+    </section>
+  </main>
+
+  <footer><span>MADE FOR NIYA</span><span>WITH CARE · 20</span></footer>
+
+  <dialog id="surpriseDialog">
+    <div class="dialog-content">
+      <button class="close-dialog" id="closeDialog" aria-label="Close">×</button>
+      <p class="eyebrow">JUST FOR YOU</p>
+      <div class="dialog-star">✳</div>
+      <h2>Happy 20th,<br><em>Niya.</em></h2>
+      <p>Hope today feels as special as you are. Enjoy every bit of it.</p>
+      <button class="pill-button" id="backToMemories">See our memories ↓</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+
+  </div>
+</body>
+</html>
